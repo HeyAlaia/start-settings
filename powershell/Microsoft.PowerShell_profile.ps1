@@ -1,3 +1,5 @@
+# 输出编码统一为 UTF-8，避免原生命令（mise/oh-my-posh）输出中文时被 GBK 错解
+[Console]::OutputEncoding = [System.Text.Encoding]::UTF8
 # ============================================================
 #  PowerShell 7 个人配置文件 (Profile)
 #  路径: $PROFILE
@@ -12,7 +14,7 @@
 #        $PROFILE.CurrentUserAllHosts
 #        (C:\Users\mrala\Documents\PowerShell\profile.ps1)
 # ============================================================
-
+        
 # 可选：更严格的错误检查（按需取消注释）
 # Set-StrictMode -Version Latest
 # $ErrorActionPreference = 'Stop'
